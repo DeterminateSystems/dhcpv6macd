@@ -3,7 +3,7 @@ module github.com/DeterminateSystems/dhcpv6macd
 go 1.25.0
 
 require (
-	github.com/insomniacslk/dhcp v0.0.0-20231206064809-8c70d406f6d2
+	github.com/insomniacslk/dhcp v0.0.0-20261014062924-c6bb46ad3f3a
 	github.com/looplab/fsm v1.0.3
 	github.com/matthewpi/certwatcher v1.2.0
 	github.com/mdlayher/netx v0.0.0-20230430222610-7e21880baee8
