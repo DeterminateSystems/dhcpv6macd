@@ -105,7 +105,7 @@
               #vendorSha256 = pkgs.lib.fakeSha256;
 
               goSum = ./go.sum;
-              vendorHash = "sha256-56pQT6GWUpUQeEI6Z77NcgGcBigZcEz8crCi93SmvIc=";
+              vendorHash = "sha256-Rwtj/2bn1D9T8PuN+DSDlT/zqcRPbCJMisIUJXUct7A=";
             };
           }
           // (
