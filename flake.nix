@@ -46,7 +46,6 @@
         {
           default = pkgs.mkShell {
             buildInputs = with pkgs; [
-              codespell
               eclint
               go
               go-tools
