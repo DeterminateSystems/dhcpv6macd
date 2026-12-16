@@ -46,7 +46,6 @@
         {
           default = pkgs.mkShell {
             buildInputs = with pkgs; [
-              codespell
               eclint
               go
               go-tools
@@ -105,7 +104,7 @@
               #vendorSha256 = pkgs.lib.fakeSha256;
 
               goSum = ./go.sum;
-              vendorHash = "sha256-Rwtj/2bn1D9T8PuN+DSDlT/zqcRPbCJMisIUJXUct7A=";
+              vendorHash = "sha256-45DwQLTTrCaX1IUq5/AlLK/Zk88jBBKB1cqQ0a0AuxU=";
             };
           }
           // (
